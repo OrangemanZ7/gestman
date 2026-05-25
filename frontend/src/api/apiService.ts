@@ -10,7 +10,7 @@ import axios from "axios";
 
 // Uso na rede
 const api = axios.create({
-  baseURL: "http://192.168.18.21:5000/api", // A porta do nosso back-end mudar o IP da máquina na rede
+  baseURL: "http://127.0.0.1:5000/api", // A porta do nosso back-end mudar o IP da máquina na rede
 });
 
 export default api;
